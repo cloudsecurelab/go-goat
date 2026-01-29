@@ -17,7 +17,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o gogoat .
 
 # Start a new stage from scratch for the runtime
-FROM alpine:latest  
+FROM alpine:3.23.3  
 
 # Set the working directory
 WORKDIR /root/
